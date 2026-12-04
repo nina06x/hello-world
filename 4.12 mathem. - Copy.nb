@@ -1,0 +1,810 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     29126,        800]
+NotebookOptionsPosition[     22064,        678]
+NotebookOutlinePosition[     22878,        703]
+CellTagsIndexPosition[     22787,        698]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Mathematica 1", "Title",ExpressionUUID->"b4777de5-8a9f-496f-a795-01779c6e64b3"],
+
+Cell[CellGroupData[{
+
+Cell["Ra\[CHacek]unanje", "Section",ExpressionUUID->"a2d751b4-961a-415c-a9f8-8beb35727939"],
+
+Cell[CellGroupData[{
+
+Cell["1. naloga", "Subsection",ExpressionUUID->"5a598e8d-91fb-4597-b6e0-f014c5c35323"],
+
+Cell[TextData[{
+ "Izra\[CHacek]unajte natan\[CHacek]no vrednost izraza ",
+ Cell[BoxData[
+  FormBox[
+   FractionBox[
+    RowBox[{
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"20", "+", "316"}], ")"}], "7"], "-", "55"}], 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"33", "\[CenterDot]", "12"}], ")"}], "3"]], TraditionalForm]],
+  ExpressionUUID->"de2be918-8746-4ca0-9635-fd388b8cae58"],
+ ", nato pa \[SHacek]e njegovo numeri\[CHacek]no vrednost na 20 mest natan\
+\[CHacek]no."
+}], "Text",ExpressionUUID->"698b2c16-17f4-460a-bdb4-b035836612ba"],
+
+Cell[BoxData[
+ FormBox["\[IndentingNewLine]", TraditionalForm]], "Input",
+ CellChangeTimes->{{4.0053730986612835`*^9, 4.0053731587187176`*^9}, 
+   4.00537319164027*^9},ExpressionUUID->"29bca49e-f12a-4a49-82bd-\
+0073f6826d92"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ FractionBox[
+  RowBox[{
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"20", "+", "316"}], ")"}], "7"], "-", "55"}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"33", "*", "12"}], ")"}], "3"]], "\[IndentingNewLine]", 
+ RowBox[{"N", "[", 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"20", "+", "316"}], ")"}], "7"], "-", "55"}], 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"33", "*", "12"}], ")"}], "3"]], ",", "20"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  FractionBox[
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"20", "+", "316"}], ")"}], "7"], "-", "55"}], 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"33", "*", "12"}], ")"}], "3"]], "//", "N"}]}], "Input",
+ CellChangeTimes->{{4.005373258580364*^9, 4.005373290071253*^9}, {
+  4.005373341032236*^9, 4.005373464993582*^9}, {4.005373506864315*^9, 
+  4.005373513362257*^9}},
+ CellLabel->"In[11]:=",ExpressionUUID->"05a9fe58-0c2c-fc42-88b6-b973bde1978e"],
+
+Cell[BoxData[
+ FractionBox["483476023799709641", "62099136"]], "Output",
+ CellChangeTimes->{
+  4.005373275680725*^9, {4.0053733177641373`*^9, 4.005373347014595*^9}, {
+   4.0053734437621307`*^9, 4.0053734715246906`*^9}, 4.005373515965061*^9},
+ CellLabel->"Out[11]=",ExpressionUUID->"aa792e07-0d57-8042-ba2d-4bbb49e02c26"],
+
+Cell[BoxData["7.78555153810368055684381824571601125014042063323`20.*^9"], \
+"Output",
+ CellChangeTimes->{
+  4.005373275680725*^9, {4.0053733177641373`*^9, 4.005373347014595*^9}, {
+   4.0053734437621307`*^9, 4.0053734715246906`*^9}, 4.00537351597254*^9},
+ CellLabel->"Out[12]=",ExpressionUUID->"bd8a3a5c-4a98-0642-97fc-c51ff0194b89"],
+
+Cell[BoxData["7.785551538103681`*^9"], "Output",
+ CellChangeTimes->{
+  4.005373275680725*^9, {4.0053733177641373`*^9, 4.005373347014595*^9}, {
+   4.0053734437621307`*^9, 4.0053734715246906`*^9}, 4.0053735159745464`*^9},
+ CellLabel->"Out[13]=",ExpressionUUID->"318fd88a-197b-3640-89b7-693925b72f60"]
+}, Open  ]],
+
+Cell[BoxData["\[IndentingNewLine]"], "Input",
+ CellChangeTimes->{
+  4.0053733656045876`*^9},ExpressionUUID->"c5e3c562-a7f5-5e48-8ff8-\
+e0b209178952"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["2. naloga", "Subsection",ExpressionUUID->"2cb78585-464d-4601-82d8-77b5bbbc8c66"],
+
+Cell[TextData[{
+ "V dokumentaciji poi\[SHacek]\[CHacek]ite funkcijo za ra\[CHacek]unanje \
+logaritmov in izra\[CHacek]unajte ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SubscriptBox["log", "3"], "81"}], TraditionalForm]],ExpressionUUID->
+  "46fb98db-c8c2-463b-9852-381e9cd3fb92"],
+ "."
+}], "Text",ExpressionUUID->"83e011c6-fb5e-4bd7-b47e-f5bc3cb6f106"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{
+  4.005373491239435*^9},ExpressionUUID->"44ab15ab-be35-4bf7-8909-\
+30175eef8286"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Log", "[", 
+  RowBox[{"3", ",", "81"}], "]"}]], "Input",
+ CellChangeTimes->{{4.0053735343563213`*^9, 4.0053735444267654`*^9}},
+ CellLabel->"In[14]:=",ExpressionUUID->"237dda22-b6c5-1147-9b59-bb5aacc7afa8"],
+
+Cell[BoxData["4"], "Output",
+ CellChangeTimes->{4.005373548943577*^9},
+ CellLabel->"Out[14]=",ExpressionUUID->"b225e47a-dc92-5649-9726-9bc97d250ef0"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["3. naloga", "Subsection",ExpressionUUID->"25d578ef-5a46-4873-8b9b-4a440f461297"],
+
+Cell[TextData[{
+ "Izra\[CHacek]unajte:\n1. odvod funkcije ",
+ Cell[BoxData[
+  FormBox[
+   FractionBox[
+    RadicalBox[
+     RowBox[{
+      RowBox[{"3", "x"}], "-", "2"}], "3"], 
+    SqrtBox[
+     RowBox[{
+      RowBox[{"2", "x"}], "+", "1"}]]], TraditionalForm]],ExpressionUUID->
+  "a8995127-63de-43e4-9b19-ef530a143265"],
+ ",\n2. integral ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SubsuperscriptBox["\[Integral]", "0", "\[Pi]"], 
+    RowBox[{"x", " ", 
+     RowBox[{"sin", " ", "x"}], " ", 
+     RowBox[{"\[DifferentialD]", "x"}]}]}], TraditionalForm]],ExpressionUUID->
+  "59f18cf2-4cb6-48b3-815b-dd0c3b0fa355"],
+ ",\n3. vsoto ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    UnderoverscriptBox["\[Sum]", 
+     RowBox[{"k", "=", "1"}], "\[Infinity]"], 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["k", "2"], "+", "1"}], 
+     SuperscriptBox["k", "4"]]}], TraditionalForm]],ExpressionUUID->
+  "884ebb17-d051-43e2-8027-e1e122b4fd58"],
+ ",\n4. levo limito ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    UnderscriptBox["lim", 
+     RowBox[{"x", "\[Rule]", 
+      SuperscriptBox["0", "-"]}]], 
+    RowBox[{"|", "x", "|", 
+     RowBox[{"ctg", " ", "x"}]}]}], TraditionalForm]],ExpressionUUID->
+  "dada50ae-666f-4a98-a4c2-2be5e4b28a93"],
+ ". Funkciji za absolutno vrednost in kotangens poi\[SHacek]\[CHacek]ite v \
+dokumentaciji, nastavitev za levo limito pa v razdelku ",
+ StyleBox["Details and Options",
+  FontSlant->"Italic"],
+ " na strani funkcije ",
+ StyleBox["Limit", "Code"],
+ "."
+}], "Text",ExpressionUUID->"e2b0efd3-22e1-4115-a3d0-738c321f1686"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{
+  4.005373555786331*^9},ExpressionUUID->"abf5d6bd-750a-4733-a18b-\
+f40bafa1c103"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"D", "[", 
+  RowBox[{
+   FractionBox[
+    RadicalBox[
+     RowBox[{
+      RowBox[{"3", "x"}], "-", "2"}], "3"], 
+    SqrtBox[
+     RowBox[{
+      RowBox[{"2", "x"}], "+", "1"}]]], ",", "x"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{"x", "*", 
+    RowBox[{"Sin", "[", "x", "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "0", ",", "Pi"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Sum", "[", 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["k", "2"], "+", "1"}], 
+    SuperscriptBox["k", "4"]], ",", 
+   RowBox[{"{", 
+    RowBox[{"k", ",", "\[Infinity]"}], "}"}]}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Limit", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"Abs", " ", "[", "x", "]"}], " ", "*", " ", 
+    RowBox[{"Cot", " ", "[", "x", "]"}]}], ",", " ", 
+   RowBox[{"x", "->", "0"}], ",", " ", 
+   RowBox[{"Direction", "->", " ", "\"\<FromBelow\>\""}]}], "]"}]}], "Input",
+ CellChangeTimes->{{4.0053735851816273`*^9, 4.0053736250516987`*^9}, {
+   4.0053757221914024`*^9, 4.0053757430155926`*^9}, 4.0053757769224777`*^9, {
+   4.005375811027174*^9, 4.005375933079258*^9}},
+ CellLabel->"In[24]:=",ExpressionUUID->"19fb40dd-eacd-5a46-8293-0880e11439c4"],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox["1", 
+   RowBox[{
+    SqrtBox[
+     RowBox[{"1", "+", 
+      RowBox[{"2", " ", "x"}]}]], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "2"}], "+", 
+       RowBox[{"3", " ", "x"}]}], ")"}], 
+     RowBox[{"2", "/", "3"}]]}]], "-", 
+  FractionBox[
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "2"}], "+", 
+      RowBox[{"3", " ", "x"}]}], ")"}], 
+    RowBox[{"1", "/", "3"}]], 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{"2", " ", "x"}]}], ")"}], 
+    RowBox[{"3", "/", "2"}]]]}]], "Output",
+ CellChangeTimes->{
+  4.005373636107231*^9, {4.0053757255477943`*^9, 4.0053757439103966`*^9}, 
+   4.0053759385909576`*^9},
+ CellLabel->"Out[24]=",ExpressionUUID->"feb5acb9-f241-4647-9448-a2938ce734fd"],
+
+Cell[BoxData["\[Pi]"], "Output",
+ CellChangeTimes->{
+  4.005373636107231*^9, {4.0053757255477943`*^9, 4.0053757439103966`*^9}, 
+   4.0053759386226673`*^9},
+ CellLabel->"Out[25]=",ExpressionUUID->"54f0cec2-0fd4-6948-8362-e785aca725cf"],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox["1", "90"], " ", 
+  SuperscriptBox["\[Pi]", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"15", "+", 
+    SuperscriptBox["\[Pi]", "2"]}], ")"}]}]], "Output",
+ CellChangeTimes->{
+  4.005373636107231*^9, {4.0053757255477943`*^9, 4.0053757439103966`*^9}, 
+   4.0053759386226673`*^9},
+ CellLabel->"Out[26]=",ExpressionUUID->"a062e8e7-b58a-b343-9f0b-e27bd830e1b5"],
+
+Cell[BoxData[
+ RowBox[{"-", "1"}]], "Output",
+ CellChangeTimes->{
+  4.005373636107231*^9, {4.0053757255477943`*^9, 4.0053757439103966`*^9}, 
+   4.0053759386226673`*^9},
+ CellLabel->"Out[27]=",ExpressionUUID->"27ceb9ec-3980-7045-9dbe-1f50f4e7c829"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.005373563254236*^9, 
+  4.005373570819561*^9}},ExpressionUUID->"a3531add-93ea-7e4f-aef8-\
+1246c5c56b09"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.005374138669674*^9, 4.0053741435512753`*^9}, {
+   4.005374182132229*^9, 4.005374291658924*^9}, 
+   4.0053757300028305`*^9},ExpressionUUID->"8ab814ab-8e72-1641-9bfd-\
+e3c304992a5f"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.0053757342947426`*^9, 
+  4.0053757342947426`*^9}},ExpressionUUID->"ac8a5974-bc88-9443-ba85-\
+83db0e05b1c0"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.005374424236786*^9, 4.0053744253538475`*^9}, {
+   4.0053744884842377`*^9, 4.005374545338629*^9}, 
+   4.005375747386156*^9},ExpressionUUID->"db5fb27a-e04a-1a4d-92fe-\
+b1846a50744a"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.0053757505390778`*^9, 
+  4.0053757505390778`*^9}},ExpressionUUID->"ab434111-dd62-b145-a4f7-\
+df393e65a72c"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.0053747959925613`*^9, 4.0053747966691036`*^9}, {
+   4.005375437417822*^9, 4.0053754573383484`*^9}, {4.005375487792675*^9, 
+   4.005375540893137*^9}, 
+   4.005375610571148*^9},ExpressionUUID->"3aad3ace-c41f-7848-bd1c-\
+b155d3a92e0b"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.005375759131466*^9, 
+  4.005375759131466*^9}},ExpressionUUID->"66638781-e00f-8a48-b2f2-\
+ff50b317a25f"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{4.0053755601364174`*^9, 4.0053755613519897`*^9}, {
+  4.005375754822975*^9, 
+  4.005375755446686*^9}},ExpressionUUID->"a26030ce-2723-dd49-b714-\
+b70c74be7fd9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["4. naloga", "Subsection",ExpressionUUID->"716d8644-d9c2-47e9-9241-6720bf285e73"],
+
+Cell[TextData[{
+ "1. Izra\[CHacek]unajte seznam skupnih deliteljev \[SHacek]tevil 42 in 108.\n\
+2. Iz seznama izberite najve\[CHacek]ji element in rezultat preverite s \
+funkcijo ",
+ StyleBox["GCD", "Code"],
+ ".\n3. V dokumentaciji poi\[SHacek]\[CHacek]ite funkcijo, ki vrne dol\
+\[ZHacek]ino seznama, in z njo pre\[SHacek]tejte skupne delitelje."
+}], "Text",ExpressionUUID->"459db669-6cd8-4c85-8ba1-79a6e6ff1f35"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{
+  4.0053740569206734`*^9},ExpressionUUID->"6f9ba8dc-3e36-403b-bfb9-\
+3f8a34db11fc"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"Intersection", "[", 
+  RowBox[{
+   RowBox[{"Divisors", "[", "42", "]"}], ",", " ", 
+   RowBox[{"Divisors", "[", "108", "]"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"GCD", " ", "[", 
+  RowBox[{"42", ",", " ", "108"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Length", "[", 
+  RowBox[{"Interection", "[", 
+   RowBox[{
+    RowBox[{"Divisors", "[", "42", "]"}], ",", " ", 
+    RowBox[{"Divisors", "[", "108", "]"}]}], "]"}], "]"}]}], "Input",
+ CellChangeTimes->{{4.005377098074339*^9, 4.005377176350361*^9}, {
+  4.005377309029524*^9, 4.005377415595913*^9}},
+ CellLabel->"In[35]:=",ExpressionUUID->"28a76e81-db2d-5f45-bdd9-1aa44bec2dec"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"1", ",", "2", ",", "3", ",", "6"}], "}"}]], "Output",
+ CellChangeTimes->{
+  4.0053771500848503`*^9, 4.005377180154644*^9, {4.005377369970171*^9, 
+   4.005377418204132*^9}},
+ CellLabel->"Out[35]=",ExpressionUUID->"ff77bd29-c38e-5d43-acc6-34d2a09236a7"],
+
+Cell[BoxData["6"], "Output",
+ CellChangeTimes->{
+  4.0053771500848503`*^9, 4.005377180154644*^9, {4.005377369970171*^9, 
+   4.0053774182082615`*^9}},
+ CellLabel->"Out[36]=",ExpressionUUID->"45d1d677-a5f1-f041-bc3c-8fa8d8a2901b"],
+
+Cell[BoxData["2"], "Output",
+ CellChangeTimes->{
+  4.0053771500848503`*^9, 4.005377180154644*^9, {4.005377369970171*^9, 
+   4.005377418210266*^9}},
+ CellLabel->"Out[37]=",ExpressionUUID->"0f3b1470-ec49-f54e-8f66-c49ecf093884"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Spremenljivke in funkcije", "Section",ExpressionUUID->"bfd1324b-58ce-4ee9-b37b-20df3186a657"],
+
+Cell[CellGroupData[{
+
+Cell["5. naloga", "Subsection",ExpressionUUID->"d64786eb-6765-4183-ade0-4172de8314ec"],
+
+Cell[TextData[{
+ "1. V dokumentaciji poi\[SHacek]\[CHacek]ite konstanto ",
+ StyleBox["Degree", "Code"],
+ " in z njo zapi\[SHacek]ite kota 1830\[Degree] in 270\[Degree].\n2. Kotoma \
+priredite imeni \[Alpha] in \[Beta].\n3. Z imenoma \[Alpha] in \[Beta] izra\
+\[CHacek]unajte vrednost izraza ",
+ Cell[BoxData[
+  FormBox[
+   FractionBox[
+    RowBox[{
+     RowBox[{"sin", " ", "\[Alpha]"}], " ", "+", " ", 
+     RowBox[{"sin", " ", "\[Beta]"}]}], 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["cos", "2"], "(", 
+      RowBox[{"\[Alpha]", " ", "-", " ", "\[Beta]"}], ")"}], " ", "-", " ", 
+     RowBox[{
+      SuperscriptBox["sin", "2"], "(", 
+      RowBox[{"\[Beta]", "-", "\[Alpha]"}], ")"}]}]], TraditionalForm]],
+  ExpressionUUID->"b412d1e4-12f0-4d30-942a-3a33880dca0f"],
+ "."
+}], "Text",ExpressionUUID->"b21ae854-99c7-4f01-9df7-938598dff268"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"df5d8286-edbc-42ad-b991-4804ad23ce48"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["6. naloga", "Subsection",ExpressionUUID->"4530fc6d-7f6e-4367-80d2-f2d6c01a64fa"],
+
+Cell[TextData[{
+ "1. Polinomu ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SuperscriptBox["x", "7"], "+", 
+    RowBox[{"2", 
+     SuperscriptBox["x", "6"]}], "-", 
+    RowBox[{"80", 
+     SuperscriptBox["x", "5"]}], "+", 
+    RowBox[{"232", 
+     SuperscriptBox["x", "4"]}], "+", 
+    RowBox[{"175", 
+     SuperscriptBox["x", "3"]}], "-", 
+    RowBox[{"826", 
+     SuperscriptBox["x", "2"]}], "+", 
+    RowBox[{"256", "x"}], "-", "1056"}], TraditionalForm]],ExpressionUUID->
+  "fa1134a7-b698-4abc-97d7-8289236e62af"],
+ " priredite ime ",
+ StyleBox["p", "Code"],
+ ".\n2. Razcepite ga s funkcijo ",
+ StyleBox["Factor", "Code"],
+ ".\n3. Razcepite ga \[SHacek]e na same linearne faktorje. Funkcija ",
+ StyleBox["Factor", "Code"],
+ " privzeto razcepi nad racionalnimi \[SHacek]tevili, zato ji morate \
+povedati, naj obseg raz\[SHacek]iri s \[SHacek]tevilom ",
+ Cell[BoxData[
+  FormBox["i", TraditionalForm]],ExpressionUUID->
+  "712b8c51-097c-4a7a-8d69-6dbd0040f9e9"],
+ ". Nastavitev za to poi\[SHacek]\[CHacek]ite v razdelku ",
+ StyleBox["Details and Options",
+  FontSlant->"Italic"],
+ " na strani funkcije ",
+ StyleBox["Factor", "Code"],
+ " v dokumentaciji. Raz\[SHacek]iritev obsega se po angle\[SHacek]ko re\
+\[CHacek]e ",
+ StyleBox["extension",
+  FontSlant->"Italic"],
+ "."
+}], "Text",ExpressionUUID->"ece76aac-2530-4ec4-922a-e8e13233e783"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"8b3b33ac-a9e4-4fee-a371-81f9a9dc14cd"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["7. naloga", "Subsection",ExpressionUUID->"8030a0fa-d39f-40c5-9c07-b0b7f6572728"],
+
+Cell[TextData[{
+ "1. Izrazu ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SuperscriptBox["x", "3"], "-", 
+    RowBox[{"3", "x"}], "+", "1"}], TraditionalForm]],ExpressionUUID->
+  "8ef861e4-b437-4916-abe4-cef749d0f433"],
+ " priredite ime ",
+ StyleBox["izraz", "Code"],
+ " in s prepisovalnim pravilom izra\[CHacek]unajte njegovo vrednost pri ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{"x", "=", "2"}], TraditionalForm]],ExpressionUUID->
+  "b858f130-947f-413b-ae03-cb41575a407b"],
+ ".\n2. Izvedite celico z vrstico ",
+ StyleBox["x = 2", "Code"],
+ ", nato pa izra\[CHacek]unajte odvod ",
+ StyleBox["D[x^3, x]", "Code"],
+ ". Preberite sporo\[CHacek]ilo o napaki.\n3. Po\[CHacek]istite ",
+ StyleBox["x", "Code"],
+ " in odvod izra\[CHacek]unajte znova."
+}], "Text",
+ CellChangeTimes->{{4.004358505117559*^9, 
+  4.0043585071339893`*^9}},ExpressionUUID->"e5deb601-0eb8-424f-ab64-\
+4b6d41e1470d"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"f528fef7-4105-4ea2-a2be-04fa349a568c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["8. naloga", "Subsection",ExpressionUUID->"27d9e3d6-f1d1-490b-bc6c-1196db9d9bf5"],
+
+Cell[TextData[{
+ "1. Definirajte funkcijo ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    RowBox[{"f", "(", "x", ")"}], "=", 
+    RowBox[{
+     SuperscriptBox["x", "3"], "-", 
+     RowBox[{"3", "x"}], "+", "1"}]}], TraditionalForm]],ExpressionUUID->
+  "b9a347f3-97c9-43af-97f0-4dcfd889317e"],
+ " in izra\[CHacek]unajte ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{"f", "(", "2", ")"}], TraditionalForm]],ExpressionUUID->
+  "3ba84d5d-9b1d-4924-b1b6-6b31d7aecb8e"],
+ " ter odvod ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{
+    SuperscriptBox["f", "\[Prime]"], "(", "x", ")"}], TraditionalForm]],
+  ExpressionUUID->"641fb46d-5b78-452a-8f01-3e807437e47d"],
+ ".\n2. S funkcijo ",
+ StyleBox["Table", "Code"],
+ " izra\[CHacek]unajte vrednosti funkcije ",
+ Cell[BoxData[
+  FormBox["f", TraditionalForm]],ExpressionUUID->
+  "b463240f-0917-4e4d-ba8c-ec9b7819907e"],
+ " v celih \[SHacek]tevilih od ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{"-", "3"}], TraditionalForm]],ExpressionUUID->
+  "b152c92b-ee4f-45c1-a48c-2eec1c1a2ca3"],
+ " do ",
+ Cell[BoxData[
+  FormBox["3", TraditionalForm]],ExpressionUUID->
+  "94246296-88cb-4fe0-b253-ba3c35f25cb5"],
+ ".\n3. Iz tabele preberite, med katerima zaporednima celima \
+\[SHacek]teviloma le\[ZHacek]i vsaka ni\[CHacek]la funkcije ",
+ Cell[BoxData[
+  FormBox["f", TraditionalForm]],ExpressionUUID->
+  "8efc0775-94a6-428a-9f97-8aae19fd4c18"],
+ "."
+}], "Text",ExpressionUUID->"6e66b1b9-803b-4bd0-914c-18f0a13d5912"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"fc520655-fffe-45d9-9899-b6f5b8db0fac"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Risanje", "Section",ExpressionUUID->"97a583e8-413b-4ad0-8f8c-676a397f8fb3"],
+
+Cell[CellGroupData[{
+
+Cell["9. naloga", "Subsection",ExpressionUUID->"92e343bf-03af-47fb-9d46-89cdf6a36a85"],
+
+Cell[TextData[{
+ "1. Nari\[SHacek]ite graf funkcije ",
+ Cell[BoxData[
+  FormBox["f", TraditionalForm]],ExpressionUUID->
+  "1321769d-4373-464e-a581-98439c0dbf49"],
+ " iz prej\[SHacek]nje naloge na intervalu ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{"[", 
+    RowBox[{
+     RowBox[{"-", "3"}], ",", "3"}], "]"}], TraditionalForm]],ExpressionUUID->
+  "7eb91413-74bb-4f17-91ea-90814b2969c7"],
+ ".\n2. V isto sliko nari\[SHacek]ite \[SHacek]e graf njenega odvoda.\n3. \
+Navpi\[CHacek]no os omejite na interval ",
+ Cell[BoxData[
+  FormBox[
+   RowBox[{"[", 
+    RowBox[{
+     RowBox[{"-", "5"}], ",", "5"}], "]"}], TraditionalForm]],ExpressionUUID->
+  "8ab86db4-aad2-45e7-808e-3b1d01ebbc60"],
+ ". Pomagajte si z nastavitvijo ",
+ StyleBox["PlotRange", "Code"],
+ " iz razdelka ",
+ StyleBox["Grafi funkcij",
+  FontSlant->"Italic"],
+ " v u\[CHacek]beniku."
+}], "Text",ExpressionUUID->"180f75d7-bccc-4869-8e6b-0c7fcf13d64f"],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"a9048d88-0034-4fb8-a162-e692ce5cb593"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["10. naloga", "Subsection",ExpressionUUID->"ae2975a8-38cf-4692-9fe9-258e3d64f9e3"],
+
+Cell["\<\
+Nari\[SHacek]ite kro\[ZHacek]nico s sredi\[SHacek]\[CHacek]em v izhodi\
+\[SHacek]\[CHacek]u in polmerom 1 ter vanjo v\[CHacek]rtan kvadrat. Ogli\
+\[SHacek]\[CHacek]a kvadrata ozna\[CHacek]ite z rde\[CHacek]imi \
+to\[CHacek]kami. Namig: lomljenka je sklenjena, \[CHacek]e je njena zadnja to\
+\[CHacek]ka enaka prvi.\
+\>", "Text",ExpressionUUID->"19f31244-d7d4-48d6-a61a-e2f55aabb2d3"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{"prostor", " ", "za", " ", "va\[SHacek]e", " ", "re\[SHacek]itve"}],
+   "*)"}]], "Input",ExpressionUUID->"1d95b3c5-ea71-4ae6-a77d-aad6a0cca5f3"],
+
+Cell["\<\
+ChannelObject::connfail: 
+   Could not connect to the server 
+    \"mqtts://channelbroker-mqtt.wolframcloud.com:8883\".\
+\>", "Message",
+ CellChangeTimes->{4.0053746928358784`*^9},
+ CellTags->"NotebookAssistantChatbarCell",
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"a1c03a6c-d6cc-d340-87be-ff164ce7b2fd"],
+
+Cell["\<\
+ChannelObject::connfail: 
+   Could not connect to the server 
+    \"mqtts://channelbroker-mqtt.wolframcloud.com:8883\".\
+\>", "Message",
+ CellChangeTimes->{4.0053747029684143`*^9},
+ CellTags->"NotebookAssistantChatbarCell",
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"eca9bb8b-62dd-5b4c-a30a-21da73e83558"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{718.5, 735},
+WindowMargins->{{-5.25, Automatic}, {Automatic, 0}},
+TaggingRules->{"NewCellStyle" -> "Text"},
+FrontEndVersion->"15.0 for Microsoft Windows (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"1fec02a9-be10-ab47-9d94-4f80b4774e57"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "NotebookAssistantChatbarCell"->{
+  Cell[21335, 652, 337, 9, 46, "Message",ExpressionUUID->"a1c03a6c-d6cc-d340-87be-ff164ce7b2fd",
+   CellTags->"NotebookAssistantChatbarCell"],
+  Cell[21675, 663, 337, 9, 46, "Message",ExpressionUUID->"eca9bb8b-62dd-5b4c-a30a-21da73e83558",
+   CellTags->"NotebookAssistantChatbarCell"]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"NotebookAssistantChatbarCell", 22477, 690}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 85, 0, 96, "Title",ExpressionUUID->"b4777de5-8a9f-496f-a795-01779c6e64b3"],
+Cell[CellGroupData[{
+Cell[686, 26, 91, 0, 66, "Section",ExpressionUUID->"a2d751b4-961a-415c-a9f8-8beb35727939"],
+Cell[CellGroupData[{
+Cell[802, 30, 86, 0, 53, "Subsection",ExpressionUUID->"5a598e8d-91fb-4597-b6e0-f014c5c35323"],
+Cell[891, 32, 563, 15, 63, "Text",ExpressionUUID->"698b2c16-17f4-460a-bdb4-b035836612ba"],
+Cell[1457, 49, 225, 4, 45, "Input",ExpressionUUID->"29bca49e-f12a-4a49-82bd-0073f6826d92"],
+Cell[CellGroupData[{
+Cell[1707, 57, 1020, 31, 138, "Input",ExpressionUUID->"05a9fe58-0c2c-fc42-88b6-b973bde1978e"],
+Cell[2730, 90, 320, 5, 46, "Output",ExpressionUUID->"aa792e07-0d57-8042-ba2d-4bbb49e02c26"],
+Cell[3053, 97, 332, 5, 32, "Output",ExpressionUUID->"bd8a3a5c-4a98-0642-97fc-c51ff0194b89"],
+Cell[3388, 104, 298, 4, 32, "Output",ExpressionUUID->"318fd88a-197b-3640-89b7-693925b72f60"]
+}, Open  ]],
+Cell[3701, 111, 149, 3, 47, "Input",ExpressionUUID->"c5e3c562-a7f5-5e48-8ff8-e0b209178952"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3887, 119, 86, 0, 53, "Subsection",ExpressionUUID->"2cb78585-464d-4601-82d8-77b5bbbc8c66"],
+Cell[3976, 121, 353, 9, 33, "Text",ExpressionUUID->"83e011c6-fb5e-4bd7-b47e-f5bc3cb6f106"],
+Cell[4332, 132, 128, 3, 28, "Input",ExpressionUUID->"44ab15ab-be35-4bf7-8909-30175eef8286"],
+Cell[CellGroupData[{
+Cell[4485, 139, 229, 4, 28, "Input",ExpressionUUID->"237dda22-b6c5-1147-9b59-bb5aacc7afa8"],
+Cell[4717, 145, 149, 2, 32, "Output",ExpressionUUID->"b225e47a-dc92-5649-9726-9bc97d250ef0"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4915, 153, 86, 0, 53, "Subsection",ExpressionUUID->"25d578ef-5a46-4873-8b9b-4a440f461297"],
+Cell[5004, 155, 1553, 49, 186, "Text",ExpressionUUID->"e2b0efd3-22e1-4115-a3d0-738c321f1686"],
+Cell[6560, 206, 128, 3, 28, "Input",ExpressionUUID->"abf5d6bd-750a-4733-a18b-f40bafa1c103"],
+Cell[CellGroupData[{
+Cell[6713, 213, 1243, 35, 140, "Input",ExpressionUUID->"19fb40dd-eacd-5a46-8293-0880e11439c4"],
+Cell[7959, 250, 819, 28, 53, "Output",ExpressionUUID->"feb5acb9-f241-4647-9448-a2938ce734fd"],
+Cell[8781, 280, 234, 4, 32, "Output",ExpressionUUID->"54f0cec2-0fd4-6948-8362-e785aca725cf"],
+Cell[9018, 286, 390, 10, 46, "Output",ExpressionUUID->"a062e8e7-b58a-b343-9f0b-e27bd830e1b5"],
+Cell[9411, 298, 247, 5, 32, "Output",ExpressionUUID->"27ceb9ec-3980-7045-9dbe-1f50f4e7c829"]
+}, Open  ]],
+Cell[9673, 306, 152, 3, 28, "Input",ExpressionUUID->"a3531add-93ea-7e4f-aef8-1246c5c56b09"],
+Cell[9828, 311, 229, 4, 28, "Input",ExpressionUUID->"8ab814ab-8e72-1641-9bfd-e3c304992a5f"],
+Cell[10060, 317, 156, 3, 28, "Input",ExpressionUUID->"ac8a5974-bc88-9443-ba85-83db0e05b1c0"],
+Cell[10219, 322, 229, 4, 28, "Input",ExpressionUUID->"db5fb27a-e04a-1a4d-92fe-b1846a50744a"],
+Cell[10451, 328, 156, 3, 28, "Input",ExpressionUUID->"ab434111-dd62-b145-a4f7-df393e65a72c"],
+Cell[10610, 333, 281, 5, 28, "Input",ExpressionUUID->"3aad3ace-c41f-7848-bd1c-b155d3a92e0b"],
+Cell[10894, 340, 152, 3, 28, "Input",ExpressionUUID->"66638781-e00f-8a48-b2f2-ff50b317a25f"],
+Cell[11049, 345, 205, 4, 28, "Input",ExpressionUUID->"a26030ce-2723-dd49-b714-b70c74be7fd9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[11291, 354, 86, 0, 53, "Subsection",ExpressionUUID->"716d8644-d9c2-47e9-9241-6720bf285e73"],
+Cell[11380, 356, 414, 7, 77, "Text",ExpressionUUID->"459db669-6cd8-4c85-8ba1-79a6e6ff1f35"],
+Cell[11797, 365, 130, 3, 28, "Input",ExpressionUUID->"6f9ba8dc-3e36-403b-bfb9-3f8a34db11fc"],
+Cell[CellGroupData[{
+Cell[11952, 372, 661, 14, 66, "Input",ExpressionUUID->"28a76e81-db2d-5f45-bdd9-1aa44bec2dec"],
+Cell[12616, 388, 291, 6, 32, "Output",ExpressionUUID->"ff77bd29-c38e-5d43-acc6-34d2a09236a7"],
+Cell[12910, 396, 228, 4, 32, "Output",ExpressionUUID->"45d1d677-a5f1-f041-bc3c-8fa8d8a2901b"],
+Cell[13141, 402, 226, 4, 32, "Output",ExpressionUUID->"0f3b1470-ec49-f54e-8f66-c49ecf093884"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[13428, 413, 99, 0, 66, "Section",ExpressionUUID->"bfd1324b-58ce-4ee9-b37b-20df3186a657"],
+Cell[CellGroupData[{
+Cell[13552, 417, 86, 0, 53, "Subsection",ExpressionUUID->"d64786eb-6765-4183-ade0-4172de8314ec"],
+Cell[13641, 419, 846, 21, 83, "Text",ExpressionUUID->"b21ae854-99c7-4f01-9df7-938598dff268"],
+Cell[14490, 442, 184, 3, 28, "Input",ExpressionUUID->"df5d8286-edbc-42ad-b991-4804ad23ce48"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[14711, 450, 86, 0, 53, "Subsection",ExpressionUUID->"4530fc6d-7f6e-4367-80d2-f2d6c01a64fa"],
+Cell[14800, 452, 1339, 39, 143, "Text",ExpressionUUID->"ece76aac-2530-4ec4-922a-e8e13233e783"],
+Cell[16142, 493, 184, 3, 28, "Input",ExpressionUUID->"8b3b33ac-a9e4-4fee-a371-81f9a9dc14cd"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[16363, 501, 86, 0, 53, "Subsection",ExpressionUUID->"8030a0fa-d39f-40c5-9c07-b0b7f6572728"],
+Cell[16452, 503, 882, 25, 121, "Text",ExpressionUUID->"e5deb601-0eb8-424f-ab64-4b6d41e1470d"],
+Cell[17337, 530, 184, 3, 28, "Input",ExpressionUUID->"f528fef7-4105-4ea2-a2be-04fa349a568c"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[17558, 538, 86, 0, 53, "Subsection",ExpressionUUID->"27d9e3d6-f1d1-490b-bc6c-1196db9d9bf5"],
+Cell[17647, 540, 1428, 42, 77, "Text",ExpressionUUID->"6e66b1b9-803b-4bd0-914c-18f0a13d5912"],
+Cell[19078, 584, 184, 3, 70, "Input",ExpressionUUID->"fc520655-fffe-45d9-9899-b6f5b8db0fac"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[19311, 593, 81, 0, 70, "Section",ExpressionUUID->"97a583e8-413b-4ad0-8f8c-676a397f8fb3"],
+Cell[CellGroupData[{
+Cell[19417, 597, 86, 0, 70, "Subsection",ExpressionUUID->"92e343bf-03af-47fb-9d46-89cdf6a36a85"],
+Cell[19506, 599, 910, 26, 70, "Text",ExpressionUUID->"180f75d7-bccc-4869-8e6b-0c7fcf13d64f"],
+Cell[20419, 627, 184, 3, 70, "Input",ExpressionUUID->"a9048d88-0034-4fb8-a162-e692ce5cb593"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[20640, 635, 87, 0, 70, "Subsection",ExpressionUUID->"ae2975a8-38cf-4692-9fe9-258e3d64f9e3"],
+Cell[20730, 637, 393, 6, 70, "Text",ExpressionUUID->"19f31244-d7d4-48d6-a61a-e2f55aabb2d3"],
+Cell[CellGroupData[{
+Cell[21148, 647, 184, 3, 28, "Input",ExpressionUUID->"1d95b3c5-ea71-4ae6-a77d-aad6a0cca5f3"],
+Cell[21335, 652, 337, 9, 46, "Message",ExpressionUUID->"a1c03a6c-d6cc-d340-87be-ff164ce7b2fd",
+ CellTags->"NotebookAssistantChatbarCell"],
+Cell[21675, 663, 337, 9, 46, "Message",ExpressionUUID->"eca9bb8b-62dd-5b4c-a30a-21da73e83558",
+ CellTags->"NotebookAssistantChatbarCell"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
